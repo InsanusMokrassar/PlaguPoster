@@ -35,6 +35,7 @@ allprojects {
     repositories {
         mavenCentral()
         google()
+        maven { url "https://repo.kotlin.link" }
         maven { url "https://nexus.inmo.dev/repository/maven-releases/" }
         mavenLocal()
     }

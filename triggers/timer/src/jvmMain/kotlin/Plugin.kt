@@ -65,7 +65,6 @@ object Plugin : Plugin {
                 toChatId = it.message.chat.id,
                 toMessageId = it.message.messageId,
                 entities = textSources,
-                ephemeralMessageParameters = null,
                 replyMarkup = buttons
             )
 

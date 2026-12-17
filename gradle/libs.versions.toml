@@ -1,20 +1,20 @@
 [versions]
 
-kotlin = "2.4.21"
-kotlin-serialization = "1.11.0"
+kotlin = "2.5.0"
+kotlin-serialization = "1.13.0"
 
-plagubot = "14.0.0"
-tgbotapi = "37.1.0"
-microutils = "0.32.0"
-kslog = "2.1.0"
-krontab = "3.1.0"
-plagubot-plugins = "0.29.0"
+plagubot = "15.0.0"
+tgbotapi = "38.1.0"
+microutils = "0.33.2"
+kslog = "3.0.0"
+krontab = "3.2.0"
+plagubot-plugins = "0.30.0"
 
 nmcp = "1.6.2"
 
-dokka = "2.2.0"
+dokka = "2.3.1"
 
-psql = "42.7.14"
+psql = "42.7.15"
 
 github-release = "2.5.2"
 

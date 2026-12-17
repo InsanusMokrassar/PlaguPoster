@@ -4,6 +4,7 @@ project.group = "$group"
 apply from: "$publishGradlePath"
 
 kotlin {
+    jvmToolchain(17)
     jvm {
         compilerOptions {
             jvmTarget = "JVM_17"

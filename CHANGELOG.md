@@ -4,7 +4,6 @@
 
 * Adapt command and timer replies to the updated TelegramBotAPI overloads
 * Add the Kotlin community dependency repository
-
 * `Versions`:
   * `kotlin`: `2.4.21` -> `2.5.0`
   * `kotlin-serialization`: `1.11.0` -> `1.13.0`

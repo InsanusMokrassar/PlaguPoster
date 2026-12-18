@@ -71,8 +71,7 @@ object Plugin : Plugin {
                     reply(
                         toChatId = it.chat.id,
                         toMessageId = it.messageId,
-                        text = "Unable to find any post related to the message in reply",
-                        ephemeralMessageParameters = null
+                        text = "Unable to find any post related to the message in reply"
                     )
 
                     return@onCommand

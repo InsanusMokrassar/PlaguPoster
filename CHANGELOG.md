@@ -1,5 +1,22 @@
 # PlaguPoster
 
+## 0.13.0
+
+* Adapt command and timer replies to the updated TelegramBotAPI overloads
+* Add the Kotlin community dependency repository
+* `Versions`:
+  * `kotlin`: `2.4.21` -> `2.5.0`
+  * `kotlin-serialization`: `1.11.0` -> `1.13.0`
+  * `microutils`: `0.32.0` -> `0.33.2`
+  * `kslog`: `2.1.0` -> `3.0.0`
+  * `tgbotapi`: `37.1.0` -> `38.1.0`
+  * `plagubot`: `14.0.0` -> `15.0.0`
+  * `plagubot-plugins`: `0.29.0` -> `0.30.0`
+  * `dokka`: `2.2.0` -> `2.3.1`
+  * `krontab`: `3.1.0` -> `3.2.0`
+  * `psql`: `42.7.14` -> `42.7.15`
+
+
 ## 0.12.0
 
 * `Versions`:
